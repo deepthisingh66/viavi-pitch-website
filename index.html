@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deepthi Rajesh, For VIAVI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+    *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:#F6F3EC;
+    color:#0B1F33;
+    font-family:'Inter',sans-serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:#B08D57;color:#F6F3EC;}
+  a{color:inherit;}
+  .wrap{max-width:920px;margin:0 auto;padding:0 32px;}
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:#B08D57;
+  }
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;letter-spacing:-0.01em;}
+
+  header{
+    border-bottom:1px solid rgba(11,31,51,0.14);
+    position:sticky;top:0;background:rgba(246,243,236,0.92);
+    backdrop-filter:blur(6px);
+    z-index:10;
+  }
+  .navrow{
+    max-width:920px;margin:0 auto;padding:18px 32px;
+    display:flex;justify-content:space-between;align-items:center;
+  }
+  .navrow .mark{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.05em;}
+  .navrow .mark b{color:#B08D57;}
+  nav a{
+    font-family:'IBM Plex Mono',monospace;font-size:12px;
+    text-decoration:none;color:#445064;margin-left:22px;
+    letter-spacing:0.02em;
+  }
+  nav a:hover{color:#0B1F33;}
+
+  .hero{padding:92px 0 60px;position:relative;}
+  .hero .eyebrow{margin-bottom:22px;}
+  .hero h1{
+    font-size:clamp(32px,4.6vw,50px);
+    line-height:1.16;
+    max-width:780px;
+    color:#0B1F33;
+  }
+  .hero h1 em{font-style:italic;color:#B08D57;}
+  .hero .sub{
+    margin-top:24px;
+    max-width:580px;
+    font-size:18px;
+    color:#445064;
+  }
+  .cta-row{margin-top:38px;display:flex;gap:16px;flex-wrap:wrap;}
+  .btn{
+    display:inline-block;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;letter-spacing:0.04em;
+    padding:14px 26px;
+    border-radius:2px;
+    text-decoration:none;
+    transition:transform .15s ease, background .15s ease;
+  }
+  .btn-primary{background:#0B1F33;color:#F6F3EC;}
+  .btn-primary:hover{background:#3F6152;transform:translateY(-1px);}
+  .btn-ghost{border:1px solid rgba(11,31,51,0.14);color:#0B1F33;}
+  .btn-ghost:hover{border-color:#B08D57;color:#B08D57;}
+
+  .rule{border-top:1px solid rgba(11,31,51,0.14);}
+  section{padding:64px 0;}
+  .label{
+    font-family:'IBM Plex Mono',monospace;font-size:12px;
+    letter-spacing:0.12em;text-transform:uppercase;color:#445064;
+    display:flex;align-items:center;gap:14px;margin-bottom:28px;
+  }
+  .label::after{content:"";flex:1;height:1px;background:rgba(11,31,51,0.14);}
+
+  .understanding p{max-width:680px;color:#445064;font-size:16.5px;margin-bottom:16px;}
+  .understanding strong{color:#0B1F33;}
+  .quote-line{
+    margin-top:22px;padding-left:20px;border-left:2px solid #B08D57;
+    font-family:'Fraunces',serif;font-size:19px;font-style:italic;color:#0B1F33;
+    max-width:600px;
+  }
+
+  .problem{
+    display:grid;grid-template-columns:56px 1fr;gap:20px;
+    padding:22px 0;border-bottom:1px solid rgba(11,31,51,0.14);
+  }
+  .problem:first-of-type{border-top:1px solid rgba(11,31,51,0.14);}
+  .problem .num{font-family:'IBM Plex Mono',monospace;color:#B08D57;font-size:14px;padding-top:3px;}
+  .problem h3{font-size:19px;margin-bottom:6px;}
+  .problem p{color:#445064;font-size:15.5px;max-width:580px;}
+
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
+  .why-list{display:flex;flex-direction:column;gap:20px;}
+  .why-item{display:flex;gap:14px;}
+  .why-item .stat{
+    font-family:'IBM Plex Mono',monospace;color:#3F6152;font-size:15px;
+    min-width:100px;font-weight:500;
+  }
+  .why-item p{color:#445064;font-size:15px;}
+  .diagram{display:flex;justify-content:center;align-items:center;}
+  .diagram svg{width:100%;max-width:340px;height:auto;}
+  .diagram-caption{
+    text-align:center;font-family:'IBM Plex Mono',monospace;font-size:11.5px;
+    color:#445064;margin-top:14px;letter-spacing:0.03em;
+  }
+
+  .phase{
+    border:1px solid rgba(11,31,51,0.14);padding:26px 26px 22px;margin-bottom:16px;
+    background:#fff;
+  }
+  .phase .phase-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px;flex-wrap:wrap;gap:6px;}
+  .phase .phase-head h3{font-size:18px;color:#0B1F33;}
+  .phase .phase-head span{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#B08D57;}
+  .phase ul{padding-left:18px;color:#445064;font-size:15px;}
+  .phase li{margin-bottom:6px;}
+  .tools{margin-top:12px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#445064;}
+  .tools b{color:#0B1F33;}
+
+  .project{padding:24px 0;border-bottom:1px solid rgba(11,31,51,0.14);}
+  .project:first-of-type{border-top:1px solid rgba(11,31,51,0.14);}
+  .project h3{font-size:18px;margin-bottom:8px;}
+  .project .meta{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#B08D57;margin-bottom:10px;}
+  .project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:10px;}
+  .project-grid div{font-size:13.5px;color:#445064;}
+  .project-grid b{display:block;color:#0B1F33;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.05em;text-transform:uppercase;margin-bottom:4px;}
+
+  .cta-section{
+    background:#0B1F33;color:#F6F3EC;
+    padding:80px 0;margin-top:20px;
+  }
+  .cta-section .eyebrow{color:#B08D57;}
+  .cta-section h2{color:#F6F3EC;font-size:clamp(26px,4vw,38px);max-width:600px;margin-top:16px;}
+  .cta-links{margin-top:34px;display:flex;gap:26px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:13.5px;}
+  .cta-links a{text-decoration:none;border-bottom:1px solid #B08D57;padding-bottom:2px;}
+  .cta-links a:hover{color:#B08D57;}
+  footer.credit{padding:28px 0;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#445064;background:#0B1F33;}
+
+  .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease, transform .6s ease;}
+  .reveal-in{opacity:1;transform:translateY(0);}
+  @media(prefers-reduced-motion: reduce){
+    .reveal{opacity:1;transform:none;transition:none;}
+  }
+
+  .tool-groups{display:grid;grid-template-columns:1fr 1fr;gap:36px;}
+  .tool-group h4{
+    font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.08em;
+    text-transform:uppercase;color:#B08D57;margin-bottom:14px;
+  }
+  .badge-row{display:flex;flex-wrap:wrap;gap:10px;}
+  .badge{
+    font-family:'IBM Plex Mono',monospace;font-size:12.5px;
+    border:1px solid rgba(11,31,51,0.14);padding:8px 14px;border-radius:2px;
+    color:#0B1F33;background:#fff;
+    transition:border-color .15s ease, transform .15s ease;
+  }
+  .badge:hover{border-color:#B08D57;transform:translateY(-2px);}
+  .badge.starred{border-color:#B08D57;background:rgba(176,141,87,0.08);}
+
+  @media(max-width:720px){
+    .tool-groups{grid-template-columns:1fr;}
+    .why-grid{grid-template-columns:1fr;}
+    .project-grid{grid-template-columns:1fr;gap:10px;}
+    nav a{margin-left:12px;font-size:11px;}
+    .hero{padding:70px 0 44px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="navrow">
+    <div class="mark">DEEPTHI RAJESH <b>·</b> FOR VIAVI</div>
+    <nav>
+      <a href="javascript:void(0)" data-target="understanding">Firm</a>
+      <a href="javascript:void(0)" data-target="problems">Problems</a>
+      <a href="javascript:void(0)" data-target="why">Why Me</a>
+      <a href="javascript:void(0)" data-target="plan">Plan</a>
+      <a href="javascript:void(0)" data-target="projects">Projects</a>
+      <a href="javascript:void(0)" data-target="contact">Contact</a>
+      <a href="javascript:void(0)" data-target="tools">Tools</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">SW Development Intern, Data Analytics · VIAVI Solutions</div>
+    <h1>How Deepthi will keep VIAVI's data <em>migration-ready</em>, the same way VIAVI keeps networks running under load.</h1>
+    <p class="sub">VIAVI builds the test and assurance systems that keep networks reliable as they scale. I build the data systems that keep the numbers behind those networks clean, migrated, and dashboard-ready, so the engineering team spends less time firefighting queries and more time shipping the migration.</p>
+    <div class="cta-row">
+      <a href="javascript:void(0)" data-target="plan" class="btn btn-primary">See My 30-60-90 Day Plan</a>
+      <a href="javascript:void(0)" data-target="contact" class="btn btn-ghost">Get In Touch</a>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section id="understanding" class="understanding">
+  <div class="wrap">
+    <div class="label">01. What I Know About VIAVI</div>
+    <p><strong>VIAVI Solutions</strong> (NASDAQ: VIAV) is a global leader in network test, monitoring, and assurance, with fiscal Q3 2026 revenue up <strong>42.8% year-over-year</strong> on surging demand from the AI infrastructure and data center ecosystem.</p>
+    <p>That growth is showing up as new validation tooling for AI data center deployments and a widening footprint across 137 countries and 30+ market segments. Growth at that pace puts pressure on the systems underneath it, and this SW Development Intern role exists to keep the SMT database migration, the SQL layer, and the Grafana reporting on top of it from becoming the bottleneck.</p>
+    <div class="quote-line">A migration this size is only as safe as the SQL and dashboards built to watch it.</div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section id="problems">
+  <div class="wrap">
+    <div class="label">02. Problems I Can Solve Here</div>
+
+    <div class="problem">
+      <div class="num">01</div>
+      <div>
+        <h3>Migration downtime risk</h3>
+        <p>I've planned a live database migration before, moving 5,000+ customer records off legacy systems into Snowflake, with a governance framework that held up after cutover, not just during it. I'd map SMT's schema and dependencies the same way before touching production.</p>
+      </div>
+    </div>
+
+    <div class="problem">
+      <div class="num">02</div>
+      <div>
+        <h3>Slow, unoptimized SQL under growing load</h3>
+        <p>At Choice Solutions, optimizing queries and stored procedures cut a reporting cycle from 45 to 31 minutes. VIAVI's data volume is scaling with the AI data center business, so the queries that were fine last year won't stay fine.</p>
+      </div>
+    </div>
+
+    <div class="problem">
+      <div class="num">03</div>
+      <div>
+        <h3>Regression results nobody outside engineering can read</h3>
+        <p>I've built Grafana dashboards specifically to visualize regression results and KPIs for non-technical stakeholders. That's not a skill I'd be learning on the job, it's already in my toolkit.</p>
+      </div>
+    </div>
+
+    <div class="problem">
+      <div class="num">04</div>
+      <div>
+        <h3>Data accuracy gaps that hide real cost</h3>
+        <p>An automated validation framework I built caught $45K in billing discrepancies that manual review had missed. The same instinct, verify rather than assume, applies directly to validating data integrity after a migration.</p>
+      </div>
+    </div>
+
+    <div class="problem">
+      <div class="num">05</div>
+      <div>
+        <h3>Fragmented reporting across teams</h3>
+        <p>I standardized KPI definitions across finance and product stakeholders, cutting alignment time in half. A cleaner SMT database only pays off if every team trusts the same numbers coming out of it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section id="why" class="why">
+  <div class="wrap">
+    <div class="label">03. Why Me, In Numbers</div>
+    <div class="why-grid">
+      <div class="why-list">
+        <div class="why-item">
+          <div class="stat">30% faster</div>
+          <p>Cut a monthly reporting cycle from 45 to 31 minutes by optimizing SQL, stored procedures, and BigQuery pipelines.</p>
+        </div>
+        <div class="why-item">
+          <div class="stat">40% fewer errors</div>
+          <p>Led an ERP migration consolidating 5,000+ customer records into Snowflake, cutting cross-team reporting errors by 40%.</p>
+        </div>
+        <div class="why-item">
+          <div class="stat">$45K found</div>
+          <p>Built a Python validation framework across 10,000+ weekly transactions that surfaced billing discrepancies automatically.</p>
+        </div>
+        <div class="why-item">
+          <div class="stat">15% accuracy</div>
+          <p>Accuracy improvement on AP/AR data delivered by that same validation layer.</p>
+        </div>
+        <div class="why-item">
+          <div class="stat">4.0 GPA</div>
+          <p>4.0 GPA in a Finance-concentration MS in Business Analytics at DePaul Kellstadt, following an undergrad term as Finance Club President.</p>
+        </div>
+      </div>
+      <div class="diagram">
+        <div>
+          <svg viewBox="0 0 340 320" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="140" cy="120" r="92" fill="none" stroke="#B08D57" stroke-width="1.4" opacity="0.85"/>
+            <circle cx="200" cy="120" r="92" fill="none" stroke="#3F6152" stroke-width="1.4" opacity="0.85"/>
+            <circle cx="170" cy="185" r="92" fill="none" stroke="#0B1F33" stroke-width="1.4" opacity="0.85"/>
+            <text x="98" y="80" font-family="IBM Plex Mono, monospace" font-size="11" fill="#0B1F33">MIGRATION</text>
+            <text x="228" y="80" font-family="IBM Plex Mono, monospace" font-size="11" fill="#0B1F33">SQL</text>
+            <text x="140" y="255" font-family="IBM Plex Mono, monospace" font-size="11" fill="#0B1F33">GRAFANA</text>
+            <text x="170" y="180" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="15" fill="#0B1F33">One pipeline</text>
+          </svg>
+          <div class="diagram-caption">MIGRATION · SQL · GRAFANA: ONE CLEAN DATA LAYER</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section id="plan">
+  <div class="wrap">
+    <div class="label">04. My 30-60-90 Day Plan</div>
+
+    <div class="phase">
+      <div class="phase-head"><h3>Days 1 to 30: Learn, Listen, Audit</h3><span>FOUNDATION</span></div>
+      <ul>
+        <li>Audit the current SMT database schema, dependencies, and known pain points with the engineering team</li>
+        <li>Document existing SQL queries and stored procedures flagged as slow or fragile</li>
+        <li>Shadow how regression results currently get reported, and where the gaps are</li>
+      </ul>
+      <div class="tools">Tools: <b>SQL</b>, database docs, <b>Grafana</b></div>
+    </div>
+
+    <div class="phase">
+      <div class="phase-head"><h3>Days 31 to 60: First Deliverables</h3><span>BUILD</span></div>
+      <ul>
+        <li>Draft the migration plan with a rollback path and a downtime budget the team signs off on</li>
+        <li>Optimize the top 5–10 slowest queries and stored procedures identified in month one</li>
+        <li>Stand up a first-draft Grafana dashboard for regression results, get feedback, iterate</li>
+      </ul>
+      <div class="tools">Tools: <b>SQL</b>, <b>Python</b>, <b>Grafana</b>, Git</div>
+    </div>
+
+    <div class="phase">
+      <div class="phase-head"><h3>Days 61 to 90: Measurable Impact</h3><span>PROVE IT</span></div>
+      <ul>
+        <li>Execute the migration in a staged environment with validated data integrity checks</li>
+        <li>Report query performance gains, benchmarked against the day-30 baseline</li>
+        <li>Hand off a documented, adopted Grafana dashboard the team uses without me in the room</li>
+      </ul>
+      <div class="tools">Tools: <b>SQL</b>, <b>Grafana</b>, documentation</div>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="label">05. Relevant Work</div>
+
+    <div class="project">
+      <h3>ERP Database Migration to Snowflake, Choice Solutions</h3>
+      <div class="meta">CLOSEST MIRROR TO THIS ROLE</div>
+      <div class="project-grid">
+        <div><b>Problem</b>Legacy systems fragmenting customer data across teams, causing reporting errors</div>
+        <div><b>Approach</b>Planned and executed a migration of 5,000+ records with a new centralized governance framework</div>
+        <div><b>Result</b>Cross-team reporting errors down 40%</div>
+      </div>
+    </div>
+
+    <div class="project">
+      <h3>Automated Data Validation Framework, Choice Solutions</h3>
+      <div class="meta">SQL + PYTHON, PRODUCTION SCALE</div>
+      <div class="project-grid">
+        <div><b>Problem</b>Manual AP/AR review missing billing discrepancies at scale</div>
+        <div><b>Approach</b>Built a Python framework validating 10,000+ weekly transactions automatically</div>
+        <div><b>Result</b>$45K in discrepancies identified, accuracy up 15%</div>
+      </div>
+    </div>
+
+    <div class="project">
+      <h3>Grafana Dashboards for Regression &amp; KPI Monitoring, Choice Solutions</h3>
+      <div class="meta">SAME TOOL VIAVI IS ASKING FOR</div>
+      <div class="project-grid">
+        <div><b>Problem</b>Stakeholders needed to track regression results without querying raw data</div>
+        <div><b>Approach</b>Built Grafana dashboards translating statistical and regression output into readable metrics</div>
+        <div><b>Result</b>Faster, self-serve decision-making for the team</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section id="tools">
+  <div class="wrap">
+    <div class="label">06. Tools I Bring on Day One</div>
+    <div class="tool-groups">
+      <div class="tool-group">
+        <h4>What the role asks for</h4>
+        <div class="badge-row">
+          <span class="badge starred">SQL</span>
+          <span class="badge starred">Stored Procedures</span>
+          <span class="badge starred">Database Migration</span>
+          <span class="badge starred">Grafana</span>
+        </div>
+      </div>
+      <div class="tool-group">
+        <h4>What I add beyond that</h4>
+        <div class="badge-row">
+          <span class="badge">Python</span>
+          <span class="badge">Snowflake</span>
+          <span class="badge">BigQuery</span>
+          <span class="badge">Power BI</span>
+          <span class="badge">Tableau</span>
+          <span class="badge">Statistical Analysis</span>
+          <span class="badge">Git</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section" id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Let's Talk</div>
+    <h2>Let's talk about the SMT migration in week one.</h2>
+    <div class="cta-links">
+      <a href="mailto:deepthi.singh66@gmail.com">deepthi.singh66@gmail.com</a>
+      <a href="https://linkedin.com/in/deepthi-singh-r99" target="_blank" rel="noopener">LinkedIn →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="credit">Built by Deepthi Rajesh for VIAVI Solutions</footer>
+
+<script>
+  document.querySelectorAll('[data-target]').forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      var target = document.getElementById(el.getAttribute('data-target'));
+      if(target){ target.scrollIntoView({behavior:'smooth', block:'start'}); }
+    });
+  });
+
+  var revealTargets = document.querySelectorAll('section, .problem, .why-item, .phase, .project, .badge');
+  revealTargets.forEach(function(el){ el.classList.add('reveal'); });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('reveal-in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.12});
+  revealTargets.forEach(function(el){ io.observe(el); });
+</script>
+
+</body>
+</html>
